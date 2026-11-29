@@ -1,4 +1,4 @@
-# Daily Digest — 2026-11-28
+# Daily Digest — 2026-11-29
 
 _A daily digest, refreshed automatically once a day._
 
@@ -16,7 +16,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-US gold coins used to say “In Gold We Trust”.
+ was Harrison Ford`s idea so that he could take a bathroom break.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +25,7 @@ US gold coins used to say “In Gold We Trust”.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"High thoughts must have high language." — Aristophanes
+"My definition of success is control." — Kenneth Branagh
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Lower Manhattan from Jersey City November 2014 panorama 3.jpg](https://upload.wikimedia.org/wikipedia/commons/b/b6/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg](https://upload.wikimedia.org/wikipedia/commons/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Lower Manhattan from Jersey City November 2014 panorama 3.jpg**
+**Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg**
 
-Four-segment panorama of Lower Manhattan, New York City, as viewed from Exchange Place, Jersey City, New Jersey
+Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home.  Bab Boudir, Taza Province, Fez-Meknes, Morocco
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -60,10 +60,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1895** — The first American automobile race takes place over the 54 miles from Chicago's Jackson Park to Evanston, Illinois. Frank Duryea wins in approximately 10 hours.
+**1872** — American Indian Wars: The Modoc War begins with the Battle of Lost River.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-11-28T15:20:46.037974+00:00 UTC_
+_Last updated: 2026-11-29T15:23:22.824716+00:00 UTC_
