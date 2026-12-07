@@ -1,11 +1,13 @@
-# Daily Digest — 2026-12-06
+# Daily Digest — 2026-12-07
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**pigsticker** *(noun)* — A large knife, used as a weapon.
+_Word lookup failed today._
+
+**Error:** `HTTP Error 404: Not Found`
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +16,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Butte County, South Dakota is the geographical center of the U.S.
+The longest recorded flight  of a chicken is 13 seconds
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +25,7 @@ Butte County, South Dakota is the geographical center of the U.S.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"A leader leads by example, not by force." — Sun Tzu
+"The salvation of the world lies in the human heart." — Vaclav Havel
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02.jpg](https://upload.wikimedia.org/wikipedia/commons/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02.jpg**
+**Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg**
 
-Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India
+Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -47,8 +49,9 @@ Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Geography · Medium]** Which of these countries is not a United Nations member state?
-> Answer: ||Niue||
+_Trivia lookup failed today._
+
+**Error:** `HTTP Error 429: Too Many Requests`
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -57,10 +60,10 @@ _A quick knowledge challenge._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1917** — Finland declares independence from Russia.
+**1983** — An Iberia Airlines Boeing 727 collides with an Aviaco DC-9 in dense fog while the two airliners are taxiing down the runway at Madrid-Barajas Airport, killing 93 people.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-06T15:29:32.775336+00:00 UTC_
+_Last updated: 2026-12-07T18:58:04.901218+00:00 UTC_
