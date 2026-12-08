@@ -1,4 +1,4 @@
-# Daily Digest — 2026-12-07
+# Daily Digest — 2026-12-08
 
 _A daily digest, refreshed automatically once a day._
 
@@ -16,7 +16,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The longest recorded flight  of a chicken is 13 seconds
+Every time you lick a stamp you consume 1/10 of a calorie.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +25,7 @@ The longest recorded flight  of a chicken is 13 seconds
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"The salvation of the world lies in the human heart." — Vaclav Havel
+"Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service." — Earl Nightingale
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![2014 Kłodzko, kościół Matki Bożej Różańcowej 32.JPG](https://upload.wikimedia.org/wikipedia/commons/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg**
+**2014 Kłodzko, kościół Matki Bożej Różańcowej 32.JPG**
 
-Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).
+This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -60,10 +60,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1983** — An Iberia Airlines Boeing 727 collides with an Aviaco DC-9 in dense fog while the two airliners are taxiing down the runway at Madrid-Barajas Airport, killing 93 people.
+**1963** — Pan Am Flight 214, a Boeing 707, is struck by lightning and crashes near Elkton, Maryland, killing all 81 people on board.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-07T18:58:04.901218+00:00 UTC_
+_Last updated: 2026-12-08T17:59:47.569659+00:00 UTC_
