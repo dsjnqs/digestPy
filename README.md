@@ -1,11 +1,11 @@
-# Daily Digest — 2026-12-09
+# Daily Digest — 2026-12-10
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**infante** *(noun)* — Any son of the king of Spain or Portugal, except the eldest or heir apparent.
+**voucher** *(noun)* — A piece of paper that entitles the holder to a discount, or that can be exchanged for goods and services.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Your stomach has to produce a new layer of mucus every 2 weeks otherwise it will digest itself.
+All polar bears are left-handed.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -34,13 +34,13 @@ _Quote lookup failed today._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg](https://upload.wikimedia.org/wikipedia/commons/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent.jpg**
+**Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg**
 
-White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India
+Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +49,8 @@ White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[General Knowledge · Easy]** What do sailors call the left side of a boat?
-> Answer: ||Port||
+**[Science: Computers · Easy]** On Twitter, what was the original character limit for a Tweet?
+> Answer: ||140||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -59,10 +59,10 @@ _A quick knowledge challenge._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**480** — Odoacer, first King of Italy, occupies Dalmatia. He later establishes his political power with the co-operation of the Roman Senate.
+**1936** — Abdication Crisis: Edward VIII signs the Instrument of Abdication.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-09T20:28:59.820811+00:00 UTC_
+_Last updated: 2026-12-10T22:18:57.628341+00:00 UTC_
