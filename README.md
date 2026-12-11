@@ -1,11 +1,11 @@
-# Daily Digest — 2026-12-10
+# Daily Digest — 2026-12-11
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**voucher** *(noun)* — A piece of paper that entitles the holder to a discount, or that can be exchanged for goods and services.
+**blunging** *(verb)* — To mix clay and water.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-All polar bears are left-handed.
+Most toilets flush in E flat.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -34,13 +34,13 @@ _Quote lookup failed today._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg](https://upload.wikimedia.org/wikipedia/commons/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Ou-Line-Series701-N12.jpg](https://upload.wikimedia.org/wikipedia/commons/8/83/Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg**
+**Ou-Line-Series701-N12.jpg**
 
-Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India
+JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +49,8 @@ Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foregr
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Science: Computers · Easy]** On Twitter, what was the original character limit for a Tweet?
-> Answer: ||140||
+**[Entertainment: Music · Medium]** '74–'75 is a 1993 single from the album Ring by what American band?
+> Answer: ||The Connells||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -59,10 +59,10 @@ _A quick knowledge challenge._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1936** — Abdication Crisis: Edward VIII signs the Instrument of Abdication.
+**1968** — The Rolling Stones Rock and Roll Circus, featuring the Rolling Stones, Jethro Tull, the Who, Taj Mahal, Marianne Faithfull, and the Dirty Mac with Yoko Ono, is filmed in Wembley, London.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-10T22:18:57.628341+00:00 UTC_
+_Last updated: 2026-12-11T23:11:07.198514+00:00 UTC_
