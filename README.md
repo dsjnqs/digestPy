@@ -1,11 +1,12 @@
-# Daily Digest — 2026-12-13
+# Daily Digest — 2026-12-15
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**edema** *(noun)* — An excessive accumulation of serum in tissue spaces or a body cavity.
+**brown** *(noun)* — A colour like that of chocolate or coffee.
+> _"The browns and greens in this painting give it a nice woodsy feel."_
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +15,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The average human eats 8 spiders in their lifetime at night.
+Half the foods eaten throughout the world today were developed by farmers in the Andes Mountains (including potatoes, maize, sweet potatoes, squash, all varieties of beans, peanuts, manioc, papayas, strawberries, mulberries and many others).
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +24,7 @@ The average human eats 8 spiders in their lifetime at night.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"To become what you are not, behave as you do not." — T.S. Eliot
+"You are not only responsible for what you say, but also for what you do not say." — Martin Luther
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,13 +33,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg](https://upload.wikimedia.org/wikipedia/commons/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Ice tube.jpg](https://upload.wikimedia.org/wikipedia/commons/a/ac/Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg**
+**Ice tube.jpg**
 
-Tracy's Rock (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 during the third EVA at the Taurus-Littrow landing site. Scientist-astronaut Harrison H. Schmitt is moving behind the boulder at left and the Lunar Roving Vehicle is parked to the right.
+Polar scientific diver in an ice well at a French scientific base in Antarctica.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ice_tube.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -58,10 +59,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1939** — World War II: Battle of the River Plate: Captain Hans Langsdorff of the German Deutschland-class cruiser (pocket battleship) Admiral Graf Spee engages with Royal Navy cruisers HMS Exeter, HMS Ajax and HMNZS Achilles.
+**1890** — Hunkpapa Lakota leader Sitting Bull is killed on Standing Rock Indian Reservation, leading to the Wounded Knee Massacre.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-13T21:13:20.158098+00:00 UTC_
+_Last updated: 2026-12-15T01:15:46.551022+00:00 UTC_
