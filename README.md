@@ -5,7 +5,7 @@ _A daily digest, refreshed automatically once a day._
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**gambados** *(noun)* — (usually plural) Either of a pair of protective leather gaiters on a saddle.
+**vanadium** *(noun)* — A chemical element (symbol V) with atomic number 23; it is a transition metal, used in the production of special steels.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Months that begin on a Sunday will always have a `Friday the 13th`.
+Sailfish can leap out of the water and into the air at a speed of 50 miles (81 km) per hour.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -64,4 +64,4 @@ _An event, person, or moment from history on this date._
 
 ---
 
-_Last updated: 2026-12-16T02:08:59.100357+00:00 UTC_
+_Last updated: 2026-12-16T16:58:25.919046+00:00 UTC_
