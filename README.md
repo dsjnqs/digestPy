@@ -1,12 +1,11 @@
-# Daily Digest — 2026-12-15
+# Daily Digest — 2026-12-16
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**brown** *(noun)* — A colour like that of chocolate or coffee.
-> _"The browns and greens in this painting give it a nice woodsy feel."_
+**gambados** *(noun)* — (usually plural) Either of a pair of protective leather gaiters on a saddle.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -15,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Half the foods eaten throughout the world today were developed by farmers in the Andes Mountains (including potatoes, maize, sweet potatoes, squash, all varieties of beans, peanuts, manioc, papayas, strawberries, mulberries and many others).
+Months that begin on a Sunday will always have a `Friday the 13th`.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -24,7 +23,7 @@ Half the foods eaten throughout the world today were developed by farmers in the
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"You are not only responsible for what you say, but also for what you do not say." — Martin Luther
+"A dream you dream alone is only a dream. A dream you dream together is reality." — Yoko Ono
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -33,13 +32,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Ice tube.jpg](https://upload.wikimedia.org/wikipedia/commons/a/ac/Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Ice tube.jpg**
+**Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg**
 
-Polar scientific diver in an ice well at a French scientific base in Antarctica.
+Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ice_tube.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -59,10 +58,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1890** — Hunkpapa Lakota leader Sitting Bull is killed on Standing Rock Indian Reservation, leading to the Wounded Knee Massacre.
+**1689** — Convention Parliament: The Declaration of Right is embodied in the Bill of Rights.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-15T01:15:46.551022+00:00 UTC_
+_Last updated: 2026-12-16T02:08:59.100357+00:00 UTC_
