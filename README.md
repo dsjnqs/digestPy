@@ -1,11 +1,11 @@
-# Daily Digest — 2026-12-16
+# Daily Digest — 2026-12-17
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**vanadium** *(noun)* — A chemical element (symbol V) with atomic number 23; it is a transition metal, used in the production of special steels.
+**dioxin** *(noun)* — Any of a broad range of toxic or carcinogenic halogenated polycyclic compounds that occur as byproducts of herbicides.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Sailfish can leap out of the water and into the air at a speed of 50 miles (81 km) per hour.
+Thirty-five percent of the people who use personal ads for dating are already married.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Sailfish can leap out of the water and into the air at a speed of 50 miles (81 k
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"A dream you dream alone is only a dream. A dream you dream together is reality." — Yoko Ono
+"Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy." — Robert Kiyosaki
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,13 +32,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Paro Taktsang, Bhutan (edited).jpg](https://upload.wikimedia.org/wikipedia/commons/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg**
+**Paro Taktsang, Bhutan (edited).jpg**
 
-Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia
+Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced Vajrayana Buddhism in the early 9th century. It was built in 1692 by 4th Druk Desi Tenzin Rabgye. Today is the national day of Bhutan.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -58,10 +58,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1689** — Convention Parliament: The Declaration of Right is embodied in the Bill of Rights.
+**1983** — Provisional IRA members detonate a car bomb at Harrods Department Store in London. Three police officers and three civilians are killed.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-16T16:58:25.919046+00:00 UTC_
+_Last updated: 2026-12-17T12:45:19.652822+00:00 UTC_
