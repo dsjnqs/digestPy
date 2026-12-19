@@ -1,11 +1,11 @@
-# Daily Digest — 2026-12-18
+# Daily Digest — 2026-12-19
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**keratinizing** *(verb)* — To convert into keratin.
+**quitclaims** *(verb)* — To relinquish or release (a claim, title etc.); to transfer (an interest in property).
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Every year 4 people in the UK die putting their trousers on.
+The state of Florida is bigger than England.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Every year 4 people in the UK die putting their trousers on.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"Start the day with love, spend the day with love, fill the day with love and end the day with love." — Sathya Sai Baba
+"Others have seen what is and asked why. I have seen what could be and asked why not" — Pablo Picasso
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,13 +32,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg](https://upload.wikimedia.org/wikipedia/commons/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg**
+**Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg**
 
-Chital (Axis axis) in Keoladeo National Park, India
+Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,7 +49,7 @@ _A quick knowledge challenge._
 
 _Trivia lookup failed today._
 
-**Error:** `HTTP Error 429: Too Many Requests`
+**Error:** `<urlopen error timed out>`
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -58,10 +58,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1878** — The Al-Thani family become the rulers of the state of Qatar.
+**1187** — Pope Clement III is elected.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-18T12:23:58.474817+00:00 UTC_
+_Last updated: 2026-12-19T11:47:34.006552+00:00 UTC_
