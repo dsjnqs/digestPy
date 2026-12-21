@@ -1,4 +1,4 @@
-# Daily Digest — 2026-12-20
+# Daily Digest — 2026-12-21
 
 _A daily digest, refreshed automatically once a day._
 
@@ -16,7 +16,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-"Almost" is the longest word in the English language with all the letters in alphabetical order.
+Shakespeare invented the words “assassination” and “bump.”
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +25,7 @@ _Something true, interesting, or surprising._
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"Health is the greatest of all possessions." — Jonathan Swift
+"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop." — Mother Teresa
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg](https://upload.wikimedia.org/wikipedia/commons/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Château de Brissac - Sud Est.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg**
+**Château de Brissac - Sud Est.jpg**
 
-Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal
+Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +49,9 @@ Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portuga
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Music · Easy]** Which of the following is an album by punk rock band Anti-Flag?
-> Answer: ||For Blood And Empire||
+_Trivia lookup failed today._
+
+**Error:** `HTTP Error 429: Too Many Requests`
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -59,10 +60,10 @@ _A quick knowledge challenge._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1999** — Macau is handed over to China by Portugal.
+**1361** — The Battle of Linuesa is fought in the context of the Spanish Reconquista between the forces of the Emirate of Granada and the combined army of the Kingdom of Castile and of Jaén resulting in a Castilian victory.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-20T11:54:41.595644+00:00 UTC_
+_Last updated: 2026-12-21T14:49:00.850773+00:00 UTC_
