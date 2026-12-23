@@ -1,12 +1,13 @@
-# Daily Digest — 2026-12-22
+# Daily Digest — 2026-12-23
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**grilled** *(verb)* — To cook (food) on a grill; to barbecue.
-> _"Why don't we get together Saturday and grill some burgers?"_
+_Word lookup failed today._
+
+**Error:** `HTTP Error 404: Not Found`
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -15,7 +16,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The king of hearts is the only king without a mustache.
+$203,000,000 is spent on barbed wire each year in the U.S.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -24,7 +25,7 @@ The king of hearts is the only king without a mustache.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"Facts are the enemy of truth." — Miguel de Cervantes
+"You are not only responsible for what you say, but also for what you do not say." — Martin Luther
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -33,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Barcelona - Farola Avenida Gaudi.jpg](https://upload.wikimedia.org/wikipedia/commons/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Barcelona - Farola Avenida Gaudi.jpg**
+**Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg**
 
-Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona
+Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -59,10 +60,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**AD 69** — Emperor Vitellius is captured and murdered at the Gemonian stairs in Rome.
+**1968** — The 82 sailors from the USS Pueblo are released after eleven months of internment in North Korea.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-22T13:48:01.247704+00:00 UTC_
+_Last updated: 2026-12-23T13:29:48.276606+00:00 UTC_
