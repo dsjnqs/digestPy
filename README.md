@@ -1,4 +1,4 @@
-# Daily Digest — 2026-12-23
+# Daily Digest — 2026-12-24
 
 _A daily digest, refreshed automatically once a day._
 
@@ -16,7 +16,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-$203,000,000 is spent on barbed wire each year in the U.S.
+God is not mentioned once in the book of Esther.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +25,7 @@ $203,000,000 is spent on barbed wire each year in the U.S.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"You are not only responsible for what you say, but also for what you do not say." — Martin Luther
+"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists." — Eric Hoffer
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Phipps Conservatory winter 2015 Broderie Room.jpg](https://upload.wikimedia.org/wikipedia/commons/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg**
+**Phipps Conservatory winter 2015 Broderie Room.jpg**
 
-Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.
+The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -60,10 +60,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1968** — The 82 sailors from the USS Pueblo are released after eleven months of internment in North Korea.
+**1966** — A Canadair CL-44 chartered by the United States military crashes into a small village in South Vietnam, killing 129.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-23T13:29:48.276606+00:00 UTC_
+_Last updated: 2026-12-24T13:37:37.438677+00:00 UTC_
