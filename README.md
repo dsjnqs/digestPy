@@ -1,13 +1,12 @@
-# Daily Digest — 2026-12-24
+# Daily Digest — 2026-12-25
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-_Word lookup failed today._
-
-**Error:** `HTTP Error 404: Not Found`
+**consuming** *(verb)* — To use up.
+> _"The power plant consumes 30 tons of coal per hour."_
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -16,7 +15,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-God is not mentioned once in the book of Esther.
+The mother of Michael Nesmith of "The Monkees" invented whiteout.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +24,7 @@ God is not mentioned once in the book of Esther.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists." — Eric Hoffer
+"Change is hardest at the beginning, messiest in the middle and best at the end." — Robin Sharma
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +33,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Phipps Conservatory winter 2015 Broderie Room.jpg](https://upload.wikimedia.org/wikipedia/commons/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Phipps Conservatory winter 2015 Broderie Room.jpg**
+**Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg**
 
-The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015
+The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -60,10 +59,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1966** — A Canadair CL-44 chartered by the United States military crashes into a small village in South Vietnam, killing 129.
+**1950** — The Stone of Scone, traditional coronation stone of British monarchs, is taken from Westminster Abbey by Scottish nationalist students. It later turns up in Scotland on April 11, 1951.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-24T13:37:37.438677+00:00 UTC_
+_Last updated: 2026-12-25T13:28:05.090131+00:00 UTC_
