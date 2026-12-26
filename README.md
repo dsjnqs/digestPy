@@ -1,12 +1,11 @@
-# Daily Digest — 2026-12-25
+# Daily Digest — 2026-12-26
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**consuming** *(verb)* — To use up.
-> _"The power plant consumes 30 tons of coal per hour."_
+**sundials** *(noun)* — A device measuring the time of day by the position of a shadow cast by a pole or plate (gnomon) upon an engraved series of marks.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -15,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The mother of Michael Nesmith of "The Monkees" invented whiteout.
+Michigan was the first state to have roadside picnic tables.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -24,7 +23,7 @@ The mother of Michael Nesmith of "The Monkees" invented whiteout.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"Change is hardest at the beginning, messiest in the middle and best at the end." — Robin Sharma
+"Preoccupied with a single leaf you won't see the tree." — Unknown
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -33,13 +32,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg**
+**021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg**
 
-The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.
+Baby wild alpine ibex at Creux du Van with snow
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -59,10 +58,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1950** — The Stone of Scone, traditional coronation stone of British monarchs, is taken from Westminster Abbey by Scottish nationalist students. It later turns up in Scotland on April 11, 1951.
+**1994** — Four Armed Islamic Group hijackers seize control of Air France Flight 8969. When the plane lands at Marseille, a French Gendarmerie assault team boards the aircraft and kills the hijackers.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-25T13:28:05.090131+00:00 UTC_
+_Last updated: 2026-12-26T12:46:23.735672+00:00 UTC_
