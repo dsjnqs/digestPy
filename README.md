@@ -1,11 +1,13 @@
-# Daily Digest — 2026-12-29
+# Daily Digest — 2026-12-30
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**duelled** *(verb)* — To engage in a battle.
+_Word lookup failed today._
+
+**Error:** `The read operation timed out`
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +16,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The "Dull Men's Hall of Fame" is located in Carroll, Wisconsin.
+A pregnant goldfish is called a twit.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +25,7 @@ The "Dull Men's Hall of Fame" is located in Carroll, Wisconsin.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"The difference between winning and losing is most often not quitting." — Walt Disney
+"Failure is feedback. Learn from it and move on." — Jack Butcher
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Palenis December 2021-1.jpg](https://upload.wikimedia.org/wikipedia/commons/4/44/Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Palenis December 2021-1.jpg**
+**Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg**
 
-Flower and leaves of Pallenis maritima
+Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -47,9 +49,8 @@ Flower and leaves of Pallenis maritima
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-_Trivia lookup failed today._
-
-**Error:** `HTTP Error 429: Too Many Requests`
+**[General Knowledge · Easy]** What does VR stand for?
+> Answer: ||Virtual Reality||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -58,10 +59,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**1998** — Leaders of the Khmer Rouge apologize for the 1970s genocide in Cambodia that claimed over one million lives.
+**2006** — Madrid-Barajas Airport is bombed.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-29T14:50:38.752331+00:00 UTC_
+_Last updated: 2026-12-30T13:58:26.437260+00:00 UTC_
