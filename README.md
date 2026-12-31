@@ -1,4 +1,4 @@
-# Daily Digest — 2026-12-30
+# Daily Digest — 2026-12-31
 
 _A daily digest, refreshed automatically once a day._
 
@@ -7,7 +7,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 
 _Word lookup failed today._
 
-**Error:** `The read operation timed out`
+**Error:** `HTTP Error 404: Not Found`
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -16,7 +16,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-A pregnant goldfish is called a twit.
+40,000 Americans are injured by toilets each year.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +25,7 @@ A pregnant goldfish is called a twit.
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"Failure is feedback. Learn from it and move on." — Jack Butcher
+"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass." — Unknown
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +34,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Snowflake (lumehelves).jpg](https://upload.wikimedia.org/wikipedia/commons/e/e1/Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg**
+**Snowflake (lumehelves).jpg**
 
-Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain
+Photo of a snowflake. The imaging uses microscope and focus stacking.
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +49,9 @@ Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, 
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[General Knowledge · Easy]** What does VR stand for?
-> Answer: ||Virtual Reality||
+_Trivia lookup failed today._
+
+**Error:** `HTTP Error 429: Too Many Requests`
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -59,10 +60,10 @@ _A quick knowledge challenge._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**2006** — Madrid-Barajas Airport is bombed.
+**2009** — Both a blue moon and a lunar eclipse occur.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-30T13:58:26.437260+00:00 UTC_
+_Last updated: 2026-12-31T14:13:28.775328+00:00 UTC_
