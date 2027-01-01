@@ -1,13 +1,11 @@
-# Daily Digest — 2026-12-31
+# Daily Digest — 2027-01-01
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-_Word lookup failed today._
-
-**Error:** `HTTP Error 404: Not Found`
+**sowbreads** *(noun)* — Cyclamen, plant of the genus Cyclamen
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -16,7 +14,7 @@ _Word lookup failed today._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-40,000 Americans are injured by toilets each year.
+The "Dull Men's Hall of Fame" is located in Carroll, Wisconsin.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +23,7 @@ _Something true, interesting, or surprising._
 ## 💬 Quote of the Day
 _A quote — inspirational, funny, or philosophical._
 
-"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass." — Unknown
+"Most people achieved their greatest success one step beyond what looked like their greatest failure." — Brian Tracy
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,13 +32,13 @@ _A quote — inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Snowflake (lumehelves).jpg](https://upload.wikimedia.org/wikipedia/commons/e/e1/Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Porto Covo January 2014-10a.jpg](https://upload.wikimedia.org/wikipedia/commons/6/68/Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Snowflake (lumehelves).jpg**
+**Porto Covo January 2014-10a.jpg**
 
-Photo of a snowflake. The imaging uses microscope and focus stacking.
+Surf and foam in a stormy sea at Porto Covo, Portugal
 
-[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg)
+[View full details on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg)
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -60,10 +58,10 @@ _Trivia lookup failed today._
 ## 🕰️ History of the Day
 _An event, person, or moment from history on this date._
 
-**2009** — Both a blue moon and a lunar eclipse occur.
+**1984** — Brunei becomes independent of the United Kingdom.
 
 **Source:** [On This Day API (byabbe.se)](https://byabbe.se/on-this-day/)
 
 ---
 
-_Last updated: 2026-12-31T14:13:28.775328+00:00 UTC_
+_Last updated: 2027-01-01T14:47:53.716256+00:00 UTC_
